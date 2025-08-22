@@ -1,2 +1,3 @@
-# REACT_REDUX_MINI_PROJ
-REACT_REDUX_MINI_PRACTICE_PROJECT.
+
+
+###### This is a  Mini React-Redux Practice Project. Counter and Todo!! Thank You!
